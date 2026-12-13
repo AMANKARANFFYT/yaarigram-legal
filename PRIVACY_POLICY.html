@@ -1,20 +1,47 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="What data Dostvia collects, why, who processes it, and how you can control or delete it.">
+<meta name="color-scheme" content="light dark">
 <title>Dostvia Privacy Policy</title>
 <style>
-body{font-family:system-ui,-apple-system,Roboto,sans-serif;max-width:720px;margin:0 auto;padding:24px 16px 48px;line-height:1.6;color:#111;background:#fff}
-h1{font-size:28px;margin:0 0 4px}h2{font-size:19px;margin:28px 0 6px}p,li{font-size:16px}ul,ol{padding-left:22px}
-.m{color:#666;font-size:14px}a{color:#0e8f7e}.box{background:#f2f8f7;border-radius:10px;padding:12px 14px;margin:16px 0}
-@media(prefers-color-scheme:dark){body{background:#000;color:#eee}.m{color:#aaa}.box{background:#12201e}a{color:#3ccfba}}
-</style></head><body>
+:root{--bg:#fff;--tx:#14201e;--mu:#5b6b68;--ac:#0e8f7e;--card:#f3f8f7;--bd:#dbe7e4}
+@media(prefers-color-scheme:dark){:root{--bg:#0b1110;--tx:#e8f1ef;--mu:#9bb0ac;--ac:#3ccfba;--card:#121c1a;--bd:#22322f}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:system-ui,-apple-system,Roboto,"Segoe UI",sans-serif;background:var(--bg);color:var(--tx);line-height:1.65;-webkit-text-size-adjust:100%}
+.w{max-width:720px;margin:0 auto;padding:0 18px 56px}
+.top{display:flex;align-items:center;gap:10px;padding:16px 0;border-bottom:1px solid var(--bd);margin-bottom:8px}
+.top b{font-size:20px;letter-spacing:.2px}.top a.h{color:var(--tx);text-decoration:none;display:flex;align-items:center;gap:10px}
+.dot{width:30px;height:30px;border-radius:9px;background:var(--ac);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800}
+nav.n{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px;margin:10px 0 0}
+nav.n a{color:var(--mu);text-decoration:none;padding:4px 0}nav.n a[aria-current]{color:var(--ac);font-weight:700}
+h1{font-size:30px;line-height:1.2;margin:26px 0 6px}h2{font-size:20px;margin:34px 0 8px;line-height:1.3}
+p,li{font-size:16px}ul,ol{padding-left:22px}li{margin:5px 0}
+.m{color:var(--mu);font-size:14px}a{color:var(--ac)}
+.box{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:14px 16px;margin:18px 0}
+.box.key{border-left:5px solid var(--ac)}
+.toc{columns:2;column-gap:24px;font-size:15px;padding-left:20px}
+@media(max-width:520px){.toc{columns:1}h1{font-size:26px}}
+.btn{display:inline-block;background:var(--ac);color:#fff;text-decoration:none;font-weight:700;padding:12px 18px;border-radius:12px;margin:6px 8px 6px 0}
+footer{margin-top:44px;padding-top:16px;border-top:1px solid var(--bd);font-size:14px;color:var(--mu)}
+footer a{color:var(--mu)}
+:focus-visible{outline:3px solid var(--ac);outline-offset:2px;border-radius:4px}
+@media print{nav.n{display:none}}
+</style></head><body><div class="w">
+<header class="top"><a class="h" href="index.html"><span class="dot">D</span><b>Dostvia</b></a></header>
+<nav class="n" aria-label="Pages"><a href="index.html">Home</a><a href="PRIVACY_POLICY.html" aria-current="page">Privacy Policy</a><a href="DELETE_ACCOUNT.html">Delete account</a><a href="CHILD_SAFETY.html">Child safety</a></nav>
+
 <h1>Privacy Policy</h1>
-<p class="m">Dostvia (package com.amankaranytff.vibe) · Developer: AMANKARANYTFF · Last updated: 12 December 2026</p>
-<div class="box"><b>In short:</b> Dostvia is for people aged 18 and over. We do not sell your data, we show no ads, and we do not collect your contacts or location. You can delete your account and data any time from Settings &gt; Delete account.</div>
+<p class="m">Dostvia (com.amankaranytff.vibe) · Developer: AMANKARANYTFF · Last updated: 13 December 2026</p>
+<div class="box key"><b>In short:</b> Dostvia is for people aged 18 and over. We do not sell your data, we show no ads, and we do not collect your contacts or location. You can delete your account and data any time from Settings &gt; Delete account.</div>
 
-<h2>1. Who can use Dostvia</h2>
-<p>Dostvia is only for people aged 18 and over. When you create an account you enter your date of birth only so the app can check that you are 18 or older. The date of birth is <b>not stored and not sent</b> to us or anyone else. If you are under 18 you cannot create an account.</p>
+<ol class="toc">
+<li><a href="#s1">Who can use Dostvia</a></li><li><a href="#s2">What we collect</a></li><li><a href="#s3">How we use it</a></li><li><a href="#s4">Services that process data</a></li><li><a href="#s5">Permissions</a></li><li><a href="#s6">Who can see your information</a></li><li><a href="#s7">Keeping and deleting data</a></li><li><a href="#s8">Security</a></li><li><a href="#s9">Your choices and rights</a></li><li><a href="#s10">Children</a></li><li><a href="#s11">Changes</a></li><li><a href="#s12">Contact</a></li>
+</ol>
 
-<h2>2. What we collect</h2>
+<h2 id="s1">1. Who can use Dostvia</h2>
+<p>Dostvia is only for people aged 18 and over. When you create an account you confirm that you are 18 or older and enter your date of birth only so the app can check your age. The date of birth is <b>not stored and not sent</b> to us or anyone else. If the check shows you are under 18, you cannot create an account, and your phone remembers this for 24 hours so the check cannot be repeated straight away. This small flag stays only on your device.</p>
+
+<h2 id="s2">2. What we collect</h2>
 <ul>
 <li><b>Account:</b> your username and password. Login is handled by Google Firebase Authentication. We do not ask for your email address or phone number to sign up (the app creates an internal login ID from your username).</li>
 <li><b>Profile (what you choose to add):</b> name, bio, profile photo, pronouns, gender, interests, website link, avatar and notes.</li>
@@ -22,17 +49,17 @@ h1{font-size:28px;margin:0 0 4px}h2{font-size:19px;margin:28px 0 6px}p,li{font-s
 <li><b>Messages:</b> chat messages, photos, GIFs and voice messages you send, and group chat names, member lists and group messages. Chats are protected in transit (HTTPS) but are <b>not end-to-end encrypted</b>.</li>
 <li><b>Calls:</b> voice and video calls go directly between users (WebRTC). We store only short-lived call signalling data needed to connect the call. We do not record calls.</li>
 <li><b>Activity status:</b> the time you were last active, so friends can see &ldquo;Active now&rdquo;. You can hide it in Settings &gt; Ghost mode.</li>
-<li><b>Device information:</b> your phone model, Android version and the time you last opened the app. It is shown only to you under &ldquo;Where you're logged in&rdquo;.</li>
+<li><b>Device information:</b> your phone model, Android version and the time you last opened the app. It is shown only to you under &ldquo;Where you&rsquo;re logged in&rdquo;.</li>
 <li><b>Push notification token:</b> a device token (FCM token) is stored in your profile so we can send message and activity alerts. It is removed when you log out and deleted with your account.</li>
 <li><b>Recovery details (optional):</b> a recovery Gmail address and mobile number, only if you add them in Settings. They are used only to find your account and send a one-time code if you forget your password. You can remove them any time.</li>
 <li><b>Settings and safety choices:</b> for example private account, who can message you, hidden comments, daily limit and sleep mode.</li>
 </ul>
 <p>We do <b>not</b> collect your contacts, your location, or advertising IDs, and we do not use analytics or ad SDKs.</p>
 
-<h2>3. How we use it</h2>
+<h2 id="s3">3. How we use it</h2>
 <p>Only to run the app: show your content to other users as per your privacy settings, deliver messages and notifications, connect calls, recover accounts, keep the community safe (reports, warnings, bans) and prevent misuse. We do not sell your data and we do not show ads.</p>
 
-<h2>4. Services that process data for us</h2>
+<h2 id="s4">4. Services that process data for us</h2>
 <ul>
 <li><b>Google Firebase</b> (login, database, Cloud Functions and push notifications).</li>
 <li><b>Cloudinary</b> (storage and delivery of reel and story videos you upload).</li>
@@ -41,8 +68,9 @@ h1{font-size:28px;margin:0 0 4px}h2{font-size:19px;margin:28px 0 6px}p,li{font-s
 <li><b>Google Fonts</b> (the app loads its text font, so Google may receive your IP address when the app opens).</li>
 <li><b>Call connection servers</b> (a Google STUN server and a public relay server, Open Relay by Metered) may see your IP address when a call is set up.</li>
 </ul>
+<p>These services process data only to provide their function for Dostvia. If we add paid features or other services in future, we will update this policy before they go live.</p>
 
-<h2>5. Permissions</h2>
+<h2 id="s5">5. Permissions</h2>
 <ul>
 <li><b>Camera</b> and <b>Microphone:</b> photos, reels, stories, voice messages and calls. Optional.</li>
 <li><b>Notifications:</b> message and activity alerts. Optional.</li>
@@ -50,26 +78,32 @@ h1{font-size:28px;margin:0 0 4px}h2{font-size:19px;margin:28px 0 6px}p,li{font-s
 </ul>
 <p>The app works without these permissions, but the related features will not. Dostvia does not run any background service. Notifications arrive only through push messages.</p>
 
-<h2>6. Who can see your information</h2>
+<h2 id="s6">6. Who can see your information</h2>
 <p>Your profile and posts are visible to other Dostvia users, or only to approved followers if you set your account to Private. Chats are visible only to the people in the chat. Admins can see reports and the content reported, and may remove content or warn, deactivate or ban accounts that break the rules.</p>
 
-<h2>7. How long we keep it, and deleting your data</h2>
-<p>We keep your data while your account exists. You can delete your account in the app at Settings &gt; Delete account. This removes your account, profile, posts, reels, stories and notifications and your push token. Comments you wrote and uploaded video files may remain for a short time; email us and we remove them within 30 days. Messages you sent may stay in other users' chats until they delete them. If you cannot log in, see <a href="DELETE_ACCOUNT.html">how to delete your account</a>.</p>
+<h2 id="s7">7. How long we keep it, and deleting your data</h2>
+<p>We keep your data while your account exists. You can delete your account in the app at Settings &gt; Delete account. This removes your account, profile, posts, reels, stories, notifications and push token.</p>
+<ul>
+<li><b>Group chats:</b> your group messages and membership are removed. Groups you created are deleted for all members, including their messages.</li>
+<li><b>One-to-one chats:</b> messages you sent may stay in the other person&rsquo;s chat until they delete them.</li>
+<li><b>Comments and video files:</b> they may remain for a short time. Email us and we remove them within 30 days.</li>
+</ul>
+<p>If you cannot log in, see <a href="DELETE_ACCOUNT.html">how to delete your account</a>.</p>
 
-<p>Group chats: deleting your account removes your group messages and your membership. Groups you created are deleted for all members, including their messages.</p>
-<h2>8. Security</h2>
+<h2 id="s8">8. Security</h2>
 <p>Data is sent over HTTPS and stored with Google Firebase and Cloudinary. Database rules limit who can read or change data. No system is perfectly secure, so please choose a strong password and do not share it.</p>
 
-<h2>9. Your choices and rights</h2>
+<h2 id="s9">9. Your choices and rights</h2>
 <p>You can edit your profile, make your account private, block, restrict or mute people, hide your activity status, remove your recovery details, and delete your account. You may also ask us to access, correct or delete your data by email. We reply within 30 days.</p>
 
-<h2>10. Children</h2>
+<h2 id="s10">10. Children</h2>
 <p>Dostvia is not for anyone under 18. If we learn that a person under 18 has an account, we will remove it. See our <a href="CHILD_SAFETY.html">Child Safety Standards</a>.</p>
 
-<h2>11. Changes to this policy</h2>
+<h2 id="s11">11. Changes to this policy</h2>
 <p>If we change this policy we will update the date at the top. If a change is significant, we will tell you in the app.</p>
 
-<h2>12. Contact and grievances</h2>
-<p>AMANKARANYTFF · <a href="mailto:amankaranytff@gmail.com">amankaranytff@gmail.com</a> · <a href="mailto:amanbhaiytff@gmail.com">amanbhaiytff@gmail.com</a> (in-app admin @amankaranytff). Privacy questions and complaints are answered within 30 days.</p>
-<p class="m" style="margin-top:36px"><a href="index.html">Home</a> · <a href="PRIVACY_POLICY.html">Privacy Policy</a> · <a href="DELETE_ACCOUNT.html">Delete account</a> · <a href="CHILD_SAFETY.html">Child Safety</a></p>
-</body></html>
+<h2 id="s12">12. Contact and grievances</h2>
+<p>AMANKARANYTFF · <a href="mailto:amankaranytff@gmail.com">amankaranytff@gmail.com</a>. Privacy questions and complaints are answered within 30 days.</p>
+
+<footer><p>Dostvia · Developer: AMANKARANYTFF · Contact: <a href="mailto:amankaranytff@gmail.com">amankaranytff@gmail.com</a></p><p><a href="index.html">Home</a> · <a href="PRIVACY_POLICY.html">Privacy Policy</a> · <a href="DELETE_ACCOUNT.html">Delete account</a> · <a href="CHILD_SAFETY.html">Child safety</a></p></footer>
+</div></body></html>
