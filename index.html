@@ -1,18 +1,43 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Dostvia: share reels, stories and chat with friends. Privacy policy, account deletion and child safety information.">
+<meta name="color-scheme" content="light dark">
 <title>Dostvia</title>
 <style>
-body{font-family:system-ui,-apple-system,Roboto,sans-serif;max-width:720px;margin:0 auto;padding:24px 16px 48px;line-height:1.6;color:#111;background:#fff}
-h1{font-size:28px;margin:0 0 4px}h2{font-size:19px;margin:28px 0 6px}p,li{font-size:16px}ul,ol{padding-left:22px}
-.m{color:#666;font-size:14px}a{color:#0e8f7e}.box{background:#f2f8f7;border-radius:10px;padding:12px 14px;margin:16px 0}
-@media(prefers-color-scheme:dark){body{background:#000;color:#eee}.m{color:#aaa}.box{background:#12201e}a{color:#3ccfba}}
-</style></head><body>
+:root{--bg:#fff;--tx:#14201e;--mu:#5b6b68;--ac:#0e8f7e;--card:#f3f8f7;--bd:#dbe7e4}
+@media(prefers-color-scheme:dark){:root{--bg:#0b1110;--tx:#e8f1ef;--mu:#9bb0ac;--ac:#3ccfba;--card:#121c1a;--bd:#22322f}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:system-ui,-apple-system,Roboto,"Segoe UI",sans-serif;background:var(--bg);color:var(--tx);line-height:1.65;-webkit-text-size-adjust:100%}
+.w{max-width:720px;margin:0 auto;padding:0 18px 56px}
+.top{display:flex;align-items:center;gap:10px;padding:16px 0;border-bottom:1px solid var(--bd);margin-bottom:8px}
+.top b{font-size:20px;letter-spacing:.2px}.top a.h{color:var(--tx);text-decoration:none;display:flex;align-items:center;gap:10px}
+.dot{width:30px;height:30px;border-radius:9px;background:var(--ac);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800}
+nav.n{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px;margin:10px 0 0}
+nav.n a{color:var(--mu);text-decoration:none;padding:4px 0}nav.n a[aria-current]{color:var(--ac);font-weight:700}
+h1{font-size:30px;line-height:1.2;margin:26px 0 6px}h2{font-size:20px;margin:34px 0 8px;line-height:1.3}
+p,li{font-size:16px}ul,ol{padding-left:22px}li{margin:5px 0}
+.m{color:var(--mu);font-size:14px}a{color:var(--ac)}
+.box{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:14px 16px;margin:18px 0}
+.box.key{border-left:5px solid var(--ac)}
+.toc{columns:2;column-gap:24px;font-size:15px;padding-left:20px}
+@media(max-width:520px){.toc{columns:1}h1{font-size:26px}}
+.btn{display:inline-block;background:var(--ac);color:#fff;text-decoration:none;font-weight:700;padding:12px 18px;border-radius:12px;margin:6px 8px 6px 0}
+footer{margin-top:44px;padding-top:16px;border-top:1px solid var(--bd);font-size:14px;color:var(--mu)}
+footer a{color:var(--mu)}
+:focus-visible{outline:3px solid var(--ac);outline-offset:2px;border-radius:4px}
+@media print{nav.n{display:none}}
+</style></head><body><div class="w">
+<header class="top"><a class="h" href="index.html"><span class="dot">D</span><b>Dostvia</b></a></header>
+<nav class="n" aria-label="Pages"><a href="index.html" aria-current="page">Home</a><a href="PRIVACY_POLICY.html">Privacy Policy</a><a href="DELETE_ACCOUNT.html">Delete account</a><a href="CHILD_SAFETY.html">Child safety</a></nav>
+
 <h1>Dostvia</h1>
-<p>Share reels, stories and chat with friends.</p>
-<ul>
-<li><a href="PRIVACY_POLICY.html">Privacy Policy</a></li>
-<li><a href="DELETE_ACCOUNT.html">Delete your account</a></li>
-<li><a href="CHILD_SAFETY.html">Child Safety Standards</a></li>
-</ul>
-<p class="m">Dostvia is for people aged 18 and over. Developer: AMANKARANYTFF. Contact: <a href="mailto:amankaranytff@gmail.com">amankaranytff@gmail.com</a> · <a href="mailto:amanbhaiytff@gmail.com">amanbhaiytff@gmail.com</a></p>
-</body></html>
+<p>Share photos, reels and stories, chat with friends, send voice messages and make voice or video calls. No ads, and only for people aged 18 and over.</p>
+<div class="box key"><b>Your safety and privacy.</b> We do not sell your data, we show no ads, and we do not collect your contacts or location. You can delete your account at any time.</div>
+<h2>Policies and help</h2>
+<p><a class="btn" href="PRIVACY_POLICY.html">Privacy Policy</a><a class="btn" href="DELETE_ACCOUNT.html">Delete your account</a><a class="btn" href="CHILD_SAFETY.html">Child Safety Standards</a></p>
+<h2>Contact</h2>
+<p>Questions, reports or complaints: <a href="mailto:amankaranytff@gmail.com">amankaranytff@gmail.com</a>. We reply within 30 days, and child safety reports are handled much faster (see <a href="CHILD_SAFETY.html">Child Safety Standards</a>).</p>
+<p class="m">App package: com.amankaranytff.vibe</p>
+
+<footer><p>Dostvia · Developer: AMANKARANYTFF · Contact: <a href="mailto:amankaranytff@gmail.com">amankaranytff@gmail.com</a></p><p><a href="index.html">Home</a> · <a href="PRIVACY_POLICY.html">Privacy Policy</a> · <a href="DELETE_ACCOUNT.html">Delete account</a> · <a href="CHILD_SAFETY.html">Child safety</a></p></footer>
+</div></body></html>
